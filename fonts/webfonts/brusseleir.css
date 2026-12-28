@@ -1,0 +1,11 @@
+/* Brusseleir pour le web. Gardez ce fichier a cote des .woff2, puis ecrivez : font-family: Brusseleir, sans-serif; */
+@font-face{font-family:Brusseleir;font-style:normal;font-weight:300;font-display:swap;src:url(Brusseleir-Light.woff2) format("woff2")}
+@font-face{font-family:Brusseleir;font-style:italic;font-weight:300;font-display:swap;src:url(Brusseleir-LightItalic.woff2) format("woff2")}
+@font-face{font-family:Brusseleir;font-style:normal;font-weight:350;font-display:swap;src:url(Brusseleir-SemiLight.woff2) format("woff2")}
+@font-face{font-family:Brusseleir;font-style:italic;font-weight:350;font-display:swap;src:url(Brusseleir-SemiLightItalic.woff2) format("woff2")}
+@font-face{font-family:Brusseleir;font-style:normal;font-weight:400;font-display:swap;src:url(Brusseleir-Regular.woff2) format("woff2")}
+@font-face{font-family:Brusseleir;font-style:italic;font-weight:400;font-display:swap;src:url(Brusseleir-Italic.woff2) format("woff2")}
+@font-face{font-family:Brusseleir;font-style:normal;font-weight:500;font-display:swap;src:url(Brusseleir-Medium.woff2) format("woff2")}
+@font-face{font-family:Brusseleir;font-style:italic;font-weight:500;font-display:swap;src:url(Brusseleir-MediumItalic.woff2) format("woff2")}
+@font-face{font-family:Brusseleir;font-style:normal;font-weight:700;font-display:swap;src:url(Brusseleir-Bold.woff2) format("woff2")}
+@font-face{font-family:Brusseleir;font-style:italic;font-weight:700;font-display:swap;src:url(Brusseleir-BoldItalic.woff2) format("woff2")}

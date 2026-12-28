@@ -1,0 +1,3 @@
+/* Version variable (essai) : toutes les graisses de 300 a 700 en deux fichiers. */
+@font-face{font-family:"Brusseleir Variable";font-style:normal;font-weight:300 700;font-display:swap;src:url(Brusseleir-Variable.woff2) format("woff2")}
+@font-face{font-family:"Brusseleir Variable";font-style:italic;font-weight:300 700;font-display:swap;src:url(Brusseleir-Variable-Italic.woff2) format("woff2")}
