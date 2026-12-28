@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><title>Brusseleir, het lettertype</title>
+<meta name="viewport" content="width=device-width">
+<meta name="description" content="Een Brussels lettertype met ronde uiteinden. Vrij, vijf gewichten en hun cursieven.">
+<meta property="og:type" content="website"><meta property="og:locale" content="nl_BE">
+<meta property="og:title" content="Brusseleir, het lettertype"><meta property="og:description" content="Een Brussels lettertype met ronde uiteinden. Vrij, vijf gewichten en hun cursieven.">
+<meta property="og:url" content="https://carl-lambert.github.io/brusseleir/nl.html"><meta property="og:image" content="https://carl-lambert.github.io/brusseleir/partage.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Het woord Brusseleir, van licht tot vet">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://carl-lambert.github.io/brusseleir/nl.html"><link rel="alternate" hreflang="fr" href="https://carl-lambert.github.io/brusseleir/"><link rel="alternate" hreflang="nl" href="https://carl-lambert.github.io/brusseleir/nl.html"><link rel="alternate" hreflang="en" href="https://carl-lambert.github.io/brusseleir/en.html">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/webfonts/Brusseleir-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Brusseleir;src:url(fonts/webfonts/Brusseleir-Variable.woff2) format("woff2");font-display:swap;font-weight:300 700;font-style:normal}
+@font-face{font-family:Brusseleir;src:url(fonts/webfonts/Brusseleir-Variable-Italic.woff2) format("woff2");font-display:swap;font-weight:300 700;font-style:italic}
+:root{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;font:400 20px/1.45 Brusseleir,sans-serif;overflow-x:clip}
+section,header,footer{background:var(--f);color:var(--t);padding:clamp(56px,8vw,130px) 5vw}
+header{--f:#ff5a36;--t:#2b0a3d}
+#graisses{--f:#2b0a3d;--t:#ffb3d1}
+#essai{--f:#ffb3d1;--t:#6e0012}
+#abc{--f:#ff5a36;--t:#2b0a3d}
+#signes{--f:#f6f2ea;--t:#1436d4}
+#carte{--f:#1436d4;--t:#dcf76b}
+#langues{--f:#dcf76b;--t:#0c3b2e}
+footer{--f:#0c3b2e;--t:#ff9d7a}
+h1,h2,p{margin:0}
+h2{font-size:clamp(22px,2vw,28px);font-weight:500;line-height:1.3;margin-bottom:clamp(30px,5vw,72px)}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:inherit;text-decoration-thickness:2px;text-underline-offset:.22em}a:hover{text-decoration-thickness:4px}
+:focus-visible{outline:3px solid var(--t);outline-offset:4px}
+header{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;padding-block:clamp(24px,3.4vw,52px)}
+.haut{display:flex;justify-content:space-between;gap:12px;font-weight:500;white-space:nowrap;font-size:min(20px,5vw)}
+h1{font-size:18.7vw;line-height:1.1;white-space:nowrap;cursor:default;margin-left:-.07em}
+h1 span{transition:font-weight .25s}
+header p{font-size:clamp(23px,2.4vw,36px);line-height:1.3;max-width:23em;text-wrap:balance}
+.gr{display:flex;justify-content:space-between;align-items:baseline;gap:3vw;font-size:clamp(42px,8.2vw,150px);line-height:1.16}
+.gr i{white-space:nowrap}.gr span{white-space:nowrap}
+textarea{display:block;width:100%;background:none;border:0;resize:none;overflow:hidden;font-size:clamp(44px,9.6vw,170px);line-height:1.12;padding:0 0 .15em;margin:0;border-radius:0}
+.reg{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;align-items:center}
+.reg label{display:flex;gap:18px;align-items:center;flex:1 1 300px}
+input[type=range]{flex:1;appearance:none;height:44px;background:linear-gradient(var(--t),var(--t)) center/100% 3px no-repeat}
+input[type=range]::-webkit-slider-thumb{appearance:none;width:34px;height:34px;border-radius:50%;background:var(--t);border:0}
+input[type=range]::-moz-range-thumb{width:34px;height:34px;border-radius:50%;background:var(--t);border:0}
+.p{min-height:46px;border-radius:99px;border:2px solid var(--t);background:none;padding:6px 20px}
+.p[aria-pressed=true]{background:var(--t);color:var(--f)}
+.abc p{font-size:clamp(36px,6.6vw,118px);line-height:1.14;font-weight:700;text-wrap:balance}
+.abc p+p{font-weight:300;margin-top:.55em}
+.lex{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:28px 32px;margin:clamp(48px,6vw,96px) 0 0}
+.lex dt{font-weight:700;font-size:26px}.lex dd{margin:0}
+.duo{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:5vw;align-items:start}
+.un{position:sticky;top:0;text-align:center}
+#gros{font-size:min(34vw,520px);line-height:1.25;font-weight:400;white-space:nowrap}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(56px,1fr))}
+.g button{border:0;background:none;height:62px;font-size:34px;line-height:1;padding:0;border-radius:50%}
+.g button:hover,.g button[aria-pressed=true]{background:var(--t);color:var(--f)}
+.g h3{grid-column:1/-1;font-size:20px;font-weight:500;margin:26px 0 6px}.g h3:first-child{margin-top:0}
+.l{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,5fr) minmax(0,5fr);gap:2vw;align-items:baseline;padding:.35em 0}
+.l span{line-height:1.3}.l code{font:inherit;display:block;opacity:.8}
+.l b{font-weight:400;font-size:clamp(30px,5.4vw,96px);line-height:1.15;white-space:nowrap}
+.l .a{color:#fff}
+.lg p{font-size:clamp(25px,4.8vw,84px);line-height:1.25;margin-bottom:.38em}.lg small{display:none}
+.lg p:nth-child(3n+2){font-weight:300}.lg p:nth-child(3n){font-weight:700}
+.fin{font-size:14.7vw;line-height:1.05;font-weight:700;margin-left:-.04em}
+.bas{display:flex;flex-wrap:wrap;gap:8px 40px;justify-content:space-between;margin-top:8vw}
+@media(max-width:760px){
+.duo{grid-template-columns:minmax(0,1fr)}.un{position:static}#gros{font-size:62vw}
+.gr{font-size:9.4vw}
+.l{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);padding:.7em 0}.l span{grid-column:1/-1}.l b{font-size:min(6.5vw,44px)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+#plan{--f:#1436d4;--p:#2447e2;--t:#f6f2ea;--m:#dcf76b}
+#plan{background:var(--f);color:var(--t)}
+#plan h2,#plan h3,#plan h4,#plan p{margin:0}
+#plan h2{font-size:clamp(46px,7.4vw,124px);font-weight:400;line-height:1.1;margin:clamp(36px,5vw,80px) 0 .3em;text-wrap:balance}
+#plan h3{font-size:clamp(34px,4.4vw,72px);font-weight:400;line-height:1.15;margin-bottom:.45em;text-wrap:balance}
+#plan p{max-width:34em;text-wrap:pretty}
+#plan p+p{margin-top:.7em}
+#plan b{font-weight:500;color:var(--m)}
+#plan svg{display:block;width:100%;height:auto;overflow:hidden}
+#plan .f{margin-top:clamp(28px,4vw,60px)}
+#plan .duo{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,100px);align-items:center}
+#plan .duo .f{margin:0}
+#plan .duo.inv{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+#plan .duo.inv>.f{order:-1}
+#plan .ang{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(28px,4vw,64px) clamp(20px,3vw,48px)}
+#plan .ang p{font-size:clamp(23px,2.5vw,38px);line-height:1.2;color:var(--m);margin-top:.35em}
+#plan .com{display:flex;flex-wrap:wrap;gap:clamp(48px,6vw,96px) 0;justify-content:space-between;margin-top:clamp(36px,5vw,72px)}
+#plan .com>div{width:var(--l)}
+#plan h4{font-size:clamp(24px,2.2vw,34px);font-weight:500;line-height:1.2;margin:.7em 0 .25em}
+#plan .bloc+.bloc{margin-top:clamp(56px,8vw,130px)}
+#plan .ch{display:grid;grid-template-columns:repeat(26,minmax(0,1fr));row-gap:6px;margin-top:32px;justify-items:center;position:relative}
+#plan .fiche{margin-top:clamp(28px,4vw,56px)}
+#plan .ch button{font:inherit;font-size:28px;line-height:1;width:100%;max-width:50px;aspect-ratio:1;padding:0;border:0;border-radius:50%;background:none;color:inherit;cursor:pointer}
+#plan .ch button:hover{color:var(--m)}
+#plan .ch button[aria-pressed=true]{background:var(--m);color:var(--f)}
+#plan #lu{font-size:clamp(28px,3vw,46px);line-height:1.3;color:var(--m);white-space:pre-line}
+#plan #so{margin-top:20px}
+@media(max-width:860px){#plan .duo,#plan .duo.inv{grid-template-columns:minmax(0,1fr)}
+#plan .duo.inv>.f{order:0}
+#plan .ch{grid-template-columns:repeat(26,48px);overflow-x:auto;margin-inline:-5vw;padding:4px 5vw}
+#plan .ang{grid-template-columns:repeat(2,minmax(0,1fr))}
+#plan .com>div{width:100%}
+#plan .com>div>div{width:var(--m2)}
+}
+#plan :focus-visible{outline-color:var(--m)}
+#plan .ouv{padding-top:clamp(56px,8vw,130px)}
+#plan h2{margin-top:0}
+.pied{display:flex;flex-wrap:wrap;gap:28px 48px;justify-content:space-between;align-items:center}
+.tel{display:inline-block;background:var(--t);color:var(--f);border-radius:99px;padding:.62em 1.35em .66em;font-size:clamp(22px,2vw,30px);line-height:1.1;font-weight:500;text-decoration:none;white-space:nowrap}
+.tel:hover{font-weight:700}
+footer .tel{margin-top:clamp(36px,4vw,64px)}
+.lang{display:flex;gap:.8em}.lang a{text-decoration:none}.lang a:hover,.lang a[aria-current]{text-decoration:underline;text-decoration-thickness:2px}
+@media(max-width:600px){.an{display:none}.haut{font-size:min(20px,4.7vw)}.lang{gap:.7em}}
+</style></head><body>
+<header><div class="haut"><span>Carl Lambert<span class="an">, 2012–2026</span></span><a href="#plan">Het plan</a><nav class="lang" aria-label="Taal"><a href="./" lang="fr" hreflang="fr">FR</a><a href="nl.html" lang="nl" hreflang="nl" aria-current=page>NL</a><a href="en.html" lang="en" hreflang="en">EN</a></nav></div>
+<h1 aria-label="Brusseleir"><span aria-hidden="true" style="font-weight:300">B</span><span aria-hidden="true" style="font-weight:350">r</span><span aria-hidden="true" style="font-weight:400">u</span><span aria-hidden="true" style="font-weight:450">s</span><span aria-hidden="true" style="font-weight:500">s</span><span aria-hidden="true" style="font-weight:550">e</span><span aria-hidden="true" style="font-weight:580">l</span><span aria-hidden="true" style="font-weight:620">e</span><span aria-hidden="true" style="font-weight:660">i</span><span aria-hidden="true" style="font-weight:700">r</span></h1>
+<div class="pied"><p>Een letter met ronde uiteinden, geïnspireerd op de art nouveau. Brussels? Non, peut-être!</p><a class="tel" href="https://github.com/Carl-Lambert/brusseleir/releases/download/v1.033/Brusseleir-1.033.zip">Downloaden</a></div></header>
+<section id="graisses"><h2>Vijf gewichten en hun cursieven</h2><div class="gr" style="font-weight:300"><span>Licht</span><i lang="en">Light</i></div><div class="gr" style="font-weight:350"><span>Halflicht</span><i lang="en">SemiLight</i></div><div class="gr" style="font-weight:400"><span>Normaal</span><i lang="en">Regular</i></div><div class="gr" style="font-weight:500"><span>Middel</span><i lang="en">Medium</i></div><div class="gr" style="font-weight:700"><span>Vet</span><i lang="en">Bold</i></div></section>
+<section id="essai"><h2>Nu jij</h2>
+<textarea id="t" rows="1" aria-label="Jouw tekst" spellcheck="false">Wat is dat hier voor een brol?</textarea>
+<div class="reg"><label for="w">Licht<input id="w" type="range" min="300" max="700" value="400">Vet</label><button class="p" id="it" aria-pressed="false"><i>Cursief</i></button></div>
+<div class="reg" id="op"></div></section>
+<section id="abc"><h2>Het hele alfabet, mét accent</h2><div class="abc"><p>Jef, dikkenek uit Schaarbeek, zwanst over quiz, yoga en taxi’s, maar betaalt op tijd zijn geuze.</p><p>Wat een drache! Het zinneke van Molenbeek jankt, gromt en springt quasi droog in de taxi naar Café Royal.</p></div><dl class="lex"><div><dt>Dikkenek</dt><dd>Dikke nek. Stoeft graag, en dat hoor je.</dd></div><div><dt>Zwanzen</dt><dd>Grappen maken, maar serieus.</dd></div><div><dt>Drache</dt><dd>Regen, maar dan koppiger.</dd></div><div><dt>Zinneke</dt><dd>Bastaardhond. En wij allemaal, een beetje.</dd></div><div><dt>Non, peut-être!</dt><dd>Ja, natuurlijk.</dd></div></dl></section>
+<section id="signes"><h2>417 tekens</h2><div class="duo"><div class="un"><div id="gros">B</div><div id="nom"></div></div><div class="g" id="g"></div></div></section>
+<section id="carte"><h2>Een hele brol opties, standaard uit</h2><div id="ard"></div></section>
+<section id="langues"><h2>Hoofdstad van mijn hart, in twaalf talen</h2><div class="lg"><p lang="fr"><small lang="fr">Français</small>Bruxelles, capitale de mon cœur</p><p lang="de"><small lang="fr">Allemand</small>Brüssel, Hauptstadt meines Herzens</p><p lang="es"><small lang="fr">Espagnol</small>Bruselas, capital de mi corazón</p><p lang="it"><small lang="fr">Italien</small>Bruxelles, capitale del mio cuore</p><p lang="pt"><small lang="fr">Portugais</small>Bruxelas, capital do meu coração</p><p lang="sv"><small lang="fr">Suédois</small>Bryssel, mitt hjärtas huvudstad</p><p lang="da"><small lang="fr">Danois</small>Bruxelles, mit hjertes hovedstad</p><p lang="pl"><small lang="fr">Polonais</small>Bruksela, stolica mojego serca</p><p lang="cs"><small lang="fr">Tchèque</small>Brusel, hlavní město mého srdce</p><p lang="hu"><small lang="fr">Hongrois</small>Brüsszel, szívem fővárosa</p><p lang="ro"><small lang="fr">Roumain</small>Bruxelles, capitala inimii mele</p><p lang="tr"><small lang="fr">Turc</small>Brüksel, kalbimin başkenti</p></div></section>
+<div id="plan"><section class="ouv"><h2>De blauwdruk van Brusseleir</h2>
+<p>Elke letter begint als een lijn zonder dikte, haar as. Een ronde streek volgt die lijn en geeft de letter haar lichaam. Dit zijn de maten van de tekening, in het normale gewicht, op een corps van 1000 eenheden.</p>
+<div class="f" id="mot"></div></section>
+
+<section class="duo"><div><h3>De streek is de maat</h3>
+<p>De streek is <b>80</b> eenheden dik in alle letters. De uiteinden zijn halve cirkels met straal <b>40</b>, en de hoeken zijn net zo afgerond.</p>
+<p>Eén vakje van het raster is één streek. De x is <b>7</b> vakjes hoog, de hoofdletters <b>9</b>.</p></div><div class="f" id="trait"></div></section>
+
+<section class="duo inv"><div><h3>Eén as, vijf gewichten</h3>
+<p>Van licht tot vet houdt de as bijna dezelfde vorm. Het is de streek die van <b>32</b> naar <b>112</b> eenheden gaat, aan beide kanten evenveel.</p></div><div class="f" id="axes"></div></section>
+
+<section><h3>Twee tailles, een hoge en een lage</h3>
+<p>De hoofdletters zijn niet in het midden verdeeld. E, B, M en W volgen een hoge lijn, rond <b>drie vijfde</b>. A, R en K een lage lijn, rond <b>twee vijfde</b>.</p>
+<div class="f" id="tailles"></div></section>
+
+<section><h3>De hoeken</h3>
+<p>Gemeten op de as, vanaf de horizontale. A en V hebben bijna dezelfde helling, de ene omgekeerd. N, X en Z zitten rond <b>51°</b>. Bij de kleine letters staan de v en de x iets rechter.</p>
+<div class="f ang" id="angles"></div></section>
+
+<section><div class="duo bloc"><div><h3>Rondingen, een beetje vierkant</h3>
+<p>De stippellijn is een exacte ellips van dezelfde grootte. De O steekt er aan de schouders buiten, rechts zo’n <b>22</b> eenheden. Hij oogt opener, zonder een rechthoek te worden.</p>
+<p>De kleine rondjes zijn de handvatten die de curve spannen.</p></div><div class="f" id="rond"></div></div>
+<div class="duo inv bloc"><div><h3>De ronding steekt uit</h3>
+<p>Precies op de lijn lijkt een ronde letter kleiner dan een platte. De O zakt dus <b>5</b> eenheden onder de lijn, en komt er bovenaan 5 boven.</p></div><div class="f" id="deborde"></div></div></section>
+
+<section><h3>De gedeelde rondingen</h3>
+<p>Verschillende letters delen dezelfde curve, soms omgekeerd. In het geel het gedeelde stuk: het is in elke letter hetzelfde, op <b>4</b> eenheden na.</p>
+<div class="com" id="com"></div></section>
+
+<section><h3>Het wit tussen de letters</h3>
+<p>Twee rechte stammen naast elkaar vragen de meeste lucht. Een rechte en een ronde iets minder. Twee ronde nog minder. Zo ziet het oog overal hetzelfde wit.</p>
+<div class="f" id="blanc"></div></section>
+
+<section class="duo"><div><h3>De cursief helt 10°</h3>
+<p>De as wordt schuin gezet voor de streek erbij komt. De dikte blijft dus dezelfde als bij de rechte letter. De a verandert ook van vorm en wordt rond.</p></div><div class="f" id="ital"></div></section>
+
+<section><h3>De fiche van elke letter</h3>
+<p>Kies een letter: dit zijn haar maten, en haar zusterletters, die dezelfde curve delen.</p>
+<div class="ch" id="ch"></div>
+<div class="duo fiche"><div id="ins"></div><div aria-live="polite"><p id="lu"></p><h4 id="st"></h4><div id="so"></div></div></div></section>
+
+</div>
+<footer><div class="fin">Bruxelles<br>Brussel</div><div class="bas"><span>Getekend door Carl Lambert</span><a href="https://github.com/Carl-Lambert/brusseleir">De bestanden op GitHub</a><a href="https://openfontlicense.org">Vrij lettertype, SIL Open Font License</a></div><a class="tel" href="https://github.com/Carl-Lambert/brusseleir/releases/download/v1.033/Brusseleir-1.033.zip">Brusseleir downloaden</a></footer>
+<script>{
+const $=s=>document.querySelector(s),CH=[["Hoofdletters", "ABCDEFGHIJKLMNOPQRSTUVWXYZ"], ["Kleine letters", "abcdefghijklmnopqrstuvwxyz"], ["Cijfers", "0123456789"], ["Hoofdletters met accent en speciale", "ÀÁÂÃÄÅĀĂĄÇĆĈĊČĎÈÉÊËĒĔĖĘĚĜĞĠĢĤÌÍÎÏĨĪĬĮİĴĶĹĻĽÑŃŅŇÒÓÔÕÖŌŎŐŔŖŘŚŜŞŠȘŢŤȚÙÚÛÜŨŪŬŮŰŲŴẀẂẄÝŶŸỲŹŻŽẞÆÐØÞĐĦĲĿŁŊŒŦΔΩΩ"], ["Kleine letters met accent en speciale", "àáâãäåāăąçćĉċčďèéêëēĕėęěĝğġģĥìíîïĩīĭįĵķĺļľñńņňòóôõöōŏőŕŗřśŝşšșţťțùúûüũūŭůűųŵẁẃẅýÿŷỳźżžµßæðøþđħıĳŀłŋœŧȷμπ"], ["Kleine cijfers en breuken", "²³¹¼½¾⁰⁴⁵⁶⁷⁸⁹₀₁₂₃₄₅₆₇₈₉⅓⅔"], ["Leestekens en symbolen", "!\"#$%&'()*+,-./:;\u003c=>?@[\\]^_`{|}~¡¢£¤¥¦§¨©ª«¬®¯°±´¶·¸º»¿×÷ʳʼˆˇ˘˙˚˛˜˝̧̨̦̀́̂̃̄̆̇̈̊̋̌ᵉ‐‑–—‘’‚“”„†‡•…‰′″‹›⁄⁺⁻€™←↑→↓∂∆∏∑−√∞∫≈≠≤≥◊"]];
+const O=[['frac','Breuken'],['ss03','ronde a'],['onum','Mediëvale cijfers'],['ss01','ff fi fl tt verbonden'],['ss02','ch ck st verbonden'],['dlig','Nederlandse ij']],on=new Set();
+const t=$('#t'),fit=()=>{t.style.height='auto';t.style.height=t.scrollHeight+'px'};
+const maj=()=>{t.style.fontWeight=$('#w').value;t.style.fontStyle=$('#it').ariaPressed==='true'?'italic':'normal';t.style.fontFeatureSettings=[...on].map(o=>`"${o}"`).join(',')||'normal';fit()};
+O.forEach(([k,n])=>{const b=document.createElement('button');b.className='p';b.textContent=n;b.setAttribute('aria-pressed',on.has(k));b.onclick=()=>{on.has(k)?on.delete(k):on.add(k);b.setAttribute('aria-pressed',on.has(k));maj()};$('#op').append(b)});
+$('#it').onclick=e=>{const b=$('#it');b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');t.style.fontStyle=b.getAttribute('aria-pressed')==='true'?'italic':'normal';fit()};
+t.oninput=fit;$('#w').oninput=()=>{t.style.fontWeight=$('#w').value;fit()};
+maj();document.fonts.ready.then(fit);let lw=0;const ro=new ResizeObserver(()=>{if(innerWidth!==lw){lw=innerWidth;fit()}});ro.observe(document.body);
+let cur;const pick=(b,c,n)=>{cur?.setAttribute('aria-pressed',false);cur=b;b.setAttribute('aria-pressed',true);$('#gros').textContent=c;$('#nom').textContent=n};
+for(const [titre,s] of CH){const h=document.createElement('h3');h.textContent=titre;$('#g').append(h);for(const c of s){const b=document.createElement('button');b.textContent=c;b.setAttribute('aria-pressed',false);b.onclick=()=>pick(b,c,'U+'+c.codePointAt(0).toString(16).toUpperCase().padStart(4,'0'));$('#g').append(b);if(c==='B'){pick(b,c,'U+0042')}}}
+$('#ard').innerHTML=[['Breuken','frac','3/8 15/16'],['Mediëvale cijfers','onum','Tram 92, 93'],['De ronde a','ss03','la zwanze'],['Gewone ligaturen','ss01','chouette, fieu'],['Feestelijke ligaturen','ss02','stoemp chic'],['Nederlandse IJ','dlig','ijzer, IJzer'],['Cijfers van gelijke breedte','tnum','11,10 €']].map(([n,k,s])=>`<div class="l"><span>${n}<code>${k}</code></span><b class="a">${s}</b><b class="z" style="font-feature-settings:'${k}'">${s}</b></div>`).join('');
+const L=[...document.querySelectorAll('h1 span')],W=L.map(e=>e.style.fontWeight);
+$('h1').onpointermove=e=>L.forEach(s=>{const r=s.getBoundingClientRect(),d=Math.abs(e.clientX-r.left-r.width/2);s.style.fontWeight=Math.round(700-Math.min(400,d*.9))});
+$('h1').onpointerleave=()=>L.forEach((s,i)=>s.style.fontWeight=W[i]);
+}</script><script>{
+const D={"r":{"a":[553,[[[["M",457.9,-273.8],["C",457.9,-273.8,457.9,-114.6,457.9,-39.8]],80.0],[[["M",457.9,-243.5],["C",431.3,-260.8,371.6,-279.5,282.2,-279.5],["C",222.4,-279.5,87.0,-262.6,87.0,-145.4],["C",87.0,-54.6,176.9,-34.6,260.8,-34.6],["C",362.4,-34.6,457.9,-83.7,457.9,-83.7]],80.0],[[["M",275.6,-497.4],["C",457.9,-497.4,457.9,-413.6,457.9,-273.8]],80.0],[[["M",101.6,-464.3],["C",101.6,-464.3,166.7,-497.4,275.6,-497.4]],80.0]]],"b":[566,[[[["M",95.0,-755.2],["L",95.0,-40.0]],80.0],[[["M",95.0,-448.0],["C",120.0,-477.3,200.7,-501.1,287.3,-501.1],["C",345.3,-501.1,479.0,-501.1,479.0,-270.6],["C",479.0,-40.0,345.3,-40.0,287.3,-40.0],["C",200.7,-40.0,120.0,-64.0,95.0,-93.1]],80.0]]],"c":[494,[[[["M",423.0,-62.1],["C",392.3,-45.1,352.1,-35.5,299.8,-35.5],["C",133.7,-35.5,85.4,-142.7,85.4,-274.7],["C",85.4,-406.9,133.7,-513.9,299.8,-513.9],["C",343.6,-513.9,378.8,-507.2,407.2,-495.0]],80.0]]],"d":[566,[[[["M",471.0,-755.2],["L",471.0,-40.0]],80.0],[[["M",471.0,-448.0],["C",446.0,-477.3,365.3,-501.1,278.7,-501.1],["C",220.7,-501.1,87.0,-501.1,87.0,-270.6],["C",87.0,-40.0,220.7,-40.0,278.7,-40.0],["C",365.3,-40.0,446.0,-64.0,471.0,-93.1]],80.0]]],"e":[515,[[[["M",412.4,-93.9],["C",391.6,-54.2,343.2,-35.0,264.4,-35.0],["C",139.5,-35.0,85.4,-124.6,85.4,-274.2],["C",85.4,-406.2,124.1,-513.4,257.6,-513.4],["C",397.7,-513.4,429.6,-406.2,429.6,-274.2],["L",102.8,-274.2]],80.0]]],"f":[390,[[[["M",160.9,-40.0],["L",160.9,-651.7],["C",160.9,-730.1,192.8,-755.2,255.5,-755.2],["L",295.2,-755.2]],80.0],[[["M",71.0,-500.5],["L",295.2,-500.5]],80.0]]],"g":[566,[[[["M",134.0,180.8],["C",134.0,180.8,196.1,211.2,301.1,211.2],["C",471.0,211.2,471.0,107.2,471.0,-88.0],["L",471.0,-424.0],["C",471.0,-472.0,446.1,-501.6,404.7,-501.6],["L",232.0,-501.6],["C",178.2,-501.6,87.0,-472.0,87.0,-225.6],["C",87.0,-25.6,218.2,-40.0,276.2,-40.0],["C",361.9,-40.0,443.4,-62.4,471.0,-89.6]],80.0]]],"h":[538,[[[["M",95.0,-281.0],["C",95.0,-281.0,95.0,-624.3,95.0,-755.2]],80.0],[[["M",442.7,-40.0],["L",442.7,-281.0],["C",442.7,-413.1,403.5,-520.2,268.8,-520.2],["C",127.2,-520.2,95.0,-413.1,95.0,-281.0],["L",95.0,-40.0]],80.0]]],"i":[248,[[[["M",123.8,-520.2],["L",123.8,-40.0]],80.0],[[["M",123.8,-681.0],["L",123.8,-649.6]],80.0]]],"j":[256,[[[["M",161.4,-520.2],["L",161.4,91.5],["C",161.4,170.1,129.6,195.0,66.8,195.0],["L",27.0,195.0]],80.0],[[["M",161.4,-681.0],["L",161.4,-649.6]],80.0]]],"k":[494,[[[["M",95.0,-755.2],["L",95.0,-40.0]],80.0],[[["M",399.0,-520.0],["L",95.0,-224.0]],80.0],[[["M",210.2,-336.0],["L",431.0,-40.0]],80.0]]],"l":[270,[[[["M",123.8,-765.6],["L",123.8,-94.6],["C",123.8,-38.4,123.8,-40.0,168.1,-40.0]],80.0]]],"m":[814,[[[["M",95.0,-520.0],["L",95.0,-40.0]],80.0],[[["M",95.0,-280.0],["C",95.0,-412.8,123.7,-520.0,251.0,-520.0],["C",372.7,-520.0,407.0,-412.8,407.0,-280.0],["L",407.0,-40.0]],80.0],[[["M",407.0,-280.0],["C",407.0,-412.8,435.7,-520.0,563.0,-520.0],["C",684.7,-520.0,719.0,-412.8,719.0,-280.0],["L",719.0,-40.0]],80.0]]],"n":[538,[[[["M",95.0,-281.0],["C",95.0,-281.0,95.0,-443.7,95.0,-520.2]],80.0],[[["M",442.5,-40.0],["L",442.5,-281.0],["C",442.5,-413.1,403.5,-520.2,268.8,-520.2],["C",127.0,-520.2,95.0,-413.1,95.0,-281.0],["L",95.0,-40.0]],80.0]]],"o":[582,[[[["M",496.1,-274.7],["C",496.1,-142.7,458.2,-35.5,290.8,-35.5],["C",131.6,-35.5,85.4,-142.7,85.4,-274.7],["C",85.4,-406.9,131.6,-513.9,290.8,-513.9],["C",458.2,-513.9,496.1,-406.9,496.1,-274.7],["Z"]],80.0]]],"p":[566,[[[["M",95.0,-500.8],["L",95.0,214.9]],80.0],[[["M",95.0,-448.0],["C",120.0,-477.3,200.7,-501.1,287.3,-501.1],["C",345.3,-501.1,479.0,-501.1,479.0,-270.6],["C",479.0,-40.0,345.3,-40.0,287.3,-40.0],["C",200.7,-40.0,120.0,-64.0,95.0,-93.1]],80.0]]],"q":[566,[[[["M",471.0,-500.8],["L",471.0,214.9]],80.0],[[["M",471.0,-448.0],["C",446.0,-477.3,365.3,-501.1,278.7,-501.1],["C",220.7,-501.1,87.0,-501.1,87.0,-270.6],["C",87.0,-40.0,220.7,-40.0,278.7,-40.0],["C",365.3,-40.0,446.0,-64.0,471.0,-93.1]],80.0]]],"r":[424,[[[["M",95.0,-520.0],["L",95.0,-40.0]],80.0],[[["M",95.0,-280.0],["C",95.0,-412.8,127.0,-520.0,261.4,-520.0],["C",298.2,-520.0,327.0,-513.6,351.0,-499.2]],80.0]]],"s":[506,[[[["M",79.0,-123.3],["C",79.0,-71.2,128.1,-36.1,241.6,-36.1],["C",317.0,-36.1,427.1,-51.1,427.1,-189.6],["C",427.1,-314.8,322.5,-326.3,229.5,-326.3],["C",140.6,-326.3,81.8,-326.3,81.8,-414.5],["C",81.8,-496.5,146.0,-520.6,236.1,-520.6],["C",314.1,-520.6,363.6,-496.2,374.4,-469.4]],80.0]]],"t":[366,[[[["M",161.1,-755.2],["L",161.1,-143.5],["C",161.1,-65.0,192.9,-40.0,255.6,-40.0],["L",295.3,-40.0]],80.0],[[["M",71.0,-500.5],["L",295.3,-500.5]],80.0]]],"u":[528,[[[["M",433.1,-279.2],["C",433.1,-279.2,433.1,-116.5,433.1,-40.0]],80.0],[[["M",87.0,-520.2],["C",87.0,-520.2,87.0,-334.1,87.0,-279.2],["C",87.0,-147.0,121.7,-40.0,256.4,-40.0],["C",398.2,-40.0,433.1,-147.0,433.1,-279.2],["L",433.1,-520.2]],80.0]]],"v":[526,[[[["M",75.8,-520.0],["L",263.0,-40.0],["L",450.2,-520.0]],80.0]]],"w":[664,[[[["M",587.8,-500.0],["L",493.1,-40.0],["L",331.8,-428.0],["L",170.5,-40.0],["L",75.8,-500.0]],80.0]]],"x":[504,[[[["M",75.8,-520.0],["L",427.8,-40.0]],80.0],[[["M",427.8,-520.0],["L",75.8,-40.0]],80.0]]],"y":[537,[[[["M",95.0,-520.0],["L",95.0,-280.0],["C",95.0,-147.2,133.4,-40.0,267.8,-40.0],["C",410.2,-40.0,442.2,-147.2,442.2,-280.0]],80.0],[[["M",442.2,-520.0],["L",442.2,-24.0],["C",442.2,120.0,407.0,195.2,271.0,195.2],["C",199.0,195.2,151.0,180.8,127.0,168.0]],80.0]]],"z":[504,[[[["M",75.8,-520.0],["L",427.8,-520.0],["L",75.8,-40.0],["L",427.8,-40.0]],80.0]]],"A":[736,[[[["M",77.4,-40.2],["L",368.0,-680.0],["L",658.5,-40.2]],80.0],[[["M",542.9,-290.7],["L",191.2,-290.7]],80.0]]],"B":[755,[[[["M",111.0,-399.0],["L",111.0,-75.4],["C",111.0,-55.4,134.2,-40.0,167.5,-40.0],["C",238.5,-40.0,355.6,-40.0,389.2,-40.0],["C",483.8,-40.0,667.6,-46.1,667.6,-249.4],["C",667.6,-399.5,516.3,-428.0,389.9,-428.0],["L",111.0,-428.0]],80.0],[[["M",373.7,-428.0],["C",493.6,-428.0,540.0,-473.1,540.0,-552.5],["C",540.0,-666.6,446.2,-680.0,243.0,-680.0],["C",185.1,-680.0,158.2,-680.2,111.0,-675.5]],80.0],[[["M",111.0,-337.3],["L",111.0,-676.0]],80.0]]],"C":[615,[[[["M",516.4,-62.6],["C",478.7,-44.5,430.8,-34.2,371.0,-34.2],["C",154.7,-34.2,91.8,-179.8,91.8,-359.5],["C",91.8,-539.0,154.7,-684.6,371.0,-684.6],["C",440.1,-684.6,492.9,-671.2,533.1,-647.5]],80.0]]],"D":[734,[[[["M",111.0,-680.0],["L",335.0,-680.0],["C",543.0,-680.0,647.0,-560.0,647.0,-360.0],["C",647.0,-160.0,543.0,-40.0,335.0,-40.0],["L",111.0,-40.0],["Z"]],80.0]]],"E":[646,[[[["M",575.0,-680.0],["L",111.0,-680.0],["L",111.0,-40.0],["L",575.0,-40.0]],80.0],[[["M",111.0,-428.0],["L",487.0,-428.0]],80.0]]],"F":[609,[[[["M",111.0,-40.0],["L",111.0,-428.0],["L",429.2,-428.0]],80.0],[[["M",538.2,-680.0],["L",111.0,-680.0],["L",111.0,-40.0]],80.0]]],"G":[755,[[[["M",647.6,-291.2],["C",634.5,-144.5,570.2,-33.0,371.0,-33.0],["C",154.7,-33.0,91.8,-178.6,91.8,-358.2],["C",91.8,-537.8,154.7,-683.4,371.0,-683.4],["C",534.0,-683.4,606.7,-608.8,634.8,-500.5]],80.0],[[["M",483.5,-291.2],["L",647.6,-291.2],["L",647.6,-40.0]],80.0]]],"H":[718,[[[["M",607.0,-428.0],["L",111.0,-428.0],["L",111.0,-40.0],["L",111.0,-680.0]],80.0],[[["M",607.0,-680.0],["L",607.0,-428.0],["L",607.0,-40.0]],80.0]]],"I":[222,[[[["M",111.0,-680.0],["L",111.0,-40.0]],80.0]]],"J":[567,[[[["M",456.1,-680.0],["L",456.1,-212.0],["C",456.1,-54.1,396.8,-33.4,258.0,-33.4],["C",90.8,-33.4,71.0,-102.1,71.0,-102.1]],80.0]]],"K":[654,[[[["M",111.0,-680.0],["L",111.0,-40.0]],80.0],[[["M",559.0,-680.0],["L",111.0,-291.2]],80.0],[[["M",266.2,-425.6],["L",591.0,-40.0]],80.0]]],"L":[598,[[[["M",111.0,-680.0],["L",111.0,-40.0],["L",527.0,-40.0]],80.0]]],"M":[798,[[[["M",111.0,-40.0],["L",111.0,-680.0],["L",399.0,-428.0],["L",687.0,-680.0],["L",687.0,-40.0]],80.0]]],"N":[734,[[[["M",111.0,-40.0],["L",111.0,-680.0],["L",623.0,-40.0],["L",623.0,-680.0]],80.0]]],"O":[742,[[[["M",650.2,-359.8],["C",650.2,-180.3,598.5,-34.7,371.0,-34.7],["C",154.7,-34.7,91.8,-180.3,91.8,-359.8],["C",91.8,-539.5,154.7,-685.1,371.0,-685.1],["C",598.5,-685.1,650.2,-539.5,650.2,-359.8],["Z"]],80.0]]],"P":[675,[[[["M",111.0,-291.2],["L",355.6,-291.2],["C",448.1,-291.2,603.8,-313.8,603.8,-473.1],["C",603.8,-681.9,458.8,-680.0,357.9,-680.0],["C",291.8,-680.0,111.0,-680.0,111.0,-680.0],["L",111.0,-40.0]],80.0]]],"Q":[821,[[[["M",650.2,-359.4],["C",650.2,-179.7,598.5,-34.1,371.0,-34.1],["C",154.7,-34.1,91.8,-179.7,91.8,-359.4],["C",91.8,-538.9,154.7,-684.5,371.0,-684.5],["C",598.5,-684.5,650.2,-538.9,650.2,-359.4],["Z"]],80.0],[[["M",503.2,-292.3],["L",729.6,-49.3]],80.0]]],"R":[691,[[[["M",111.0,-291.2],["L",355.6,-291.2],["C",448.1,-291.2,603.8,-313.8,603.8,-473.0],["C",603.8,-681.9,458.8,-680.0,357.9,-680.0],["C",291.8,-680.0,111.0,-680.0,111.0,-680.0],["L",111.0,-40.0]],80.0],[[["M",355.6,-291.2],["L",587.6,-40.0]],80.0]]],"S":[646,[[[["M",87.0,-151.8],["C",87.0,-81.9,153.6,-34.7,307.4,-34.7],["C",409.7,-34.7,559.0,-54.9,559.0,-240.8],["C",559.0,-408.8,417.1,-424.3,291.1,-424.3],["C",170.5,-424.3,90.8,-424.3,90.8,-542.7],["C",90.8,-652.8,177.8,-685.1,300.1,-685.1],["C",405.9,-685.1,473.0,-652.3,487.5,-616.3]],80.0]]],"T":[705,[[[["M",72.6,-680.0],["L",632.6,-680.0]],80.0],[[["M",352.6,-680.0],["L",352.6,-40.0]],80.0]]],"U":[728,[[[["M",107.8,-680.0],["L",107.8,-296.0],["C",107.8,-120.0,175.0,-33.6,363.8,-33.6],["C",552.6,-33.6,619.8,-120.0,619.8,-296.0],["L",619.8,-680.0]],80.0]]],"V":[731,[[[["M",653.4,-680.0],["L",365.4,-40.2],["L",77.4,-680.0]],80.0]]],"W":[731,[[[["M",653.4,-682.9],["L",546.8,-40.0],["L",365.4,-428.0],["L",184.0,-40.0],["L",77.4,-682.9]],80.0]]],"X":[667,[[[["M",77.4,-680.0],["L",589.4,-40.0]],80.0],[[["M",589.4,-680.0],["L",77.4,-40.0]],80.0]]],"Y":[656,[[[["M",77.4,-675.0],["L",328.0,-423.0],["L",578.4,-675.0],["L",328.0,-423.0],["L",328.0,-40.0]],80.0]]],"Z":[654,[[[["M",79.0,-680.0],["L",575.0,-680.0],["L",79.0,-40.0],["L",575.0,-40.0]],80.0]]],"0":[622,[[[["M",535.0,-360.0],["C",535.0,-179.2,490.2,-33.6,311.0,-33.6],["C",131.8,-33.6,87.0,-179.2,87.0,-360.0],["C",87.0,-540.8,131.8,-686.4,311.0,-686.4],["C",490.2,-686.4,535.0,-540.8,535.0,-360.0],["Z"]],80.0]]],"1":[422,[[[["M",103.0,-552.0],["L",279.0,-680.0],["L",279.0,-40.0]],80.0]]],"2":[622,[[[["M",103.0,-568.0],["C",127.0,-648.0,191.0,-686.4,303.0,-686.4],["C",439.0,-686.4,519.0,-624.0,519.0,-515.2],["C",519.0,-416.0,455.0,-348.8,359.0,-268.8],["L",87.0,-40.0],["L",535.0,-40.0]],80.0]]],"3":[622,[[[["M",111.0,-608.0],["C",139.8,-660.8,199.0,-686.4,295.0,-686.4],["C",423.0,-686.4,499.8,-635.2,499.8,-540.8],["C",499.8,-448.0,431.0,-400.0,311.0,-400.0],["L",231.0,-400.0]],80.0],[[["M",311.0,-400.0],["C",455.0,-400.0,535.0,-344.0,535.0,-220.8],["C",535.0,-96.0,443.8,-33.6,303.0,-33.6],["C",183.0,-33.6,111.0,-68.8,87.0,-136.0]],80.0]]],"4":[590,[[[["M",399.0,-40.0],["L",399.0,-680.0],["L",71.0,-216.0],["L",519.0,-216.0]],80.0]]],"5":[622,[[[["M",487.0,-680.0],["L",135.0,-680.0],["L",115.8,-412.8],["C",167.0,-443.2,231.0,-456.0,311.0,-456.0],["C",455.0,-456.0,535.0,-384.0,535.0,-248.0],["C",535.0,-104.0,447.0,-33.6,303.0,-33.6],["C",183.0,-33.6,111.0,-68.8,87.0,-136.0]],80.0]]],"6":[622,[[[["M",495.0,-624.0],["C",455.0,-667.2,403.8,-686.4,335.0,-686.4],["C",151.0,-686.4,87.0,-536.0,87.0,-312.0],["C",87.0,-120.0,151.0,-33.6,311.0,-33.6],["C",463.0,-33.6,535.0,-104.0,535.0,-232.0],["C",535.0,-360.0,463.0,-424.0,319.0,-424.0],["C",191.0,-424.0,103.0,-384.0,87.8,-280.0]],80.0]]],"7":[574,[[[["M",71.0,-680.0],["L",503.0,-680.0],["L",215.0,-40.0]],80.0]]],"8":[622,[[[["M",311.0,-396.8],["C",183.0,-396.8,119.0,-444.8,119.0,-540.8],["C",119.0,-635.2,191.0,-686.4,311.0,-686.4],["C",431.0,-686.4,503.0,-635.2,503.0,-540.8],["C",503.0,-444.8,439.0,-396.8,311.0,-396.8],["C",167.0,-396.8,87.0,-339.2,87.0,-219.2],["C",87.0,-96.0,167.0,-33.6,311.0,-33.6],["C",455.0,-33.6,535.0,-96.0,535.0,-219.2],["C",535.0,-339.2,455.0,-396.8,311.0,-396.8],["Z"]],80.0]]],"9":[622,[[[["M",127.0,-96.0],["C",167.0,-52.8,218.2,-33.6,287.0,-33.6],["C",471.0,-33.6,535.0,-184.0,535.0,-408.0],["C",535.0,-600.0,471.0,-686.4,311.0,-686.4],["C",159.0,-686.4,87.0,-616.0,87.0,-488.0],["C",87.0,-360.0,159.0,-296.0,303.0,-296.0],["C",431.0,-296.0,519.0,-336.0,534.2,-440.0]],80.0]]]},"w":[[676,[[[["M",103.0,-291.2],["L",347.6,-291.2],["C",440.1,-291.2,595.8,-313.8,595.8,-473.0],["C",595.8,-681.9,450.8,-680.0,349.9,-680.0],["C",283.8,-680.0,103.0,-680.0,103.0,-680.0],["L",103.0,-40.0]],32.0],[[["M",347.6,-291.2],["L",579.6,-40.0]],32.0]]],[683,[[[["M",107.0,-291.2],["L",351.6,-291.2],["C",444.1,-291.2,599.8,-313.8,599.8,-473.0],["C",599.8,-681.9,454.8,-680.0,353.9,-680.0],["C",287.8,-680.0,107.0,-680.0,107.0,-680.0],["L",107.0,-40.0]],56.0],[[["M",351.6,-291.2],["L",583.6,-40.0]],56.0]]],[691,[[[["M",111.0,-291.2],["L",355.6,-291.2],["C",448.1,-291.2,603.8,-313.8,603.8,-473.0],["C",603.8,-681.9,458.8,-680.0,357.9,-680.0],["C",291.8,-680.0,111.0,-680.0,111.0,-680.0],["L",111.0,-40.0]],80.0],[[["M",355.6,-291.2],["L",587.6,-40.0]],80.0]]],[705,[[[["M",118.2,-291.2],["L",362.8,-291.2],["C",455.3,-291.2,611.0,-313.8,611.0,-473.0],["C",611.0,-681.9,466.0,-680.0,365.1,-680.0],["C",299.0,-680.0,118.2,-680.0,118.2,-680.0],["L",118.2,-40.0]],96.0],[[["M",362.8,-291.2],["L",594.8,-40.0]],96.0]]],[720,[[[["M",125.4,-291.2],["L",370.0,-291.2],["C",462.5,-291.2,618.2,-313.8,618.2,-473.0],["C",618.2,-681.9,473.2,-680.0,372.3,-680.0],["C",306.2,-680.0,125.4,-680.0,125.4,-680.0],["L",125.4,-40.0]],112.0],[[["M",370.0,-291.2],["L",602.0,-40.0]],112.0]]]],"i":[[566,[[[["M",509.9,-500.8],["L",428.7,-40.0]],80.0],[[["M",500.6,-448.0],["C",480.8,-477.3,404.3,-501.1,317.6,-501.1],["C",259.6,-501.1,126.0,-501.1,85.3,-270.6],["C",44.7,-40.0,178.3,-40.0,236.3,-40.0],["C",323.0,-40.0,407.9,-64.0,438.0,-93.1]],80.0]]],[538,[[[["M",95.2,-281.0],["C",95.2,-281.0,123.9,-443.7,137.3,-520.2]],80.0],[[["M",400.2,-40.0],["L",442.7,-281.0],["C",466.0,-413.1,445.8,-520.2,311.1,-520.2],["C",169.3,-520.2,118.5,-413.1,95.2,-281.0],["L",52.7,-40.0]],80.0]]]],"e":{"n":[55.0,482.5],"o":[45.4,536.1]},"b":{"a":[47.0,497.9,-537.4,5.4],"b":[55.0,519.0,-795.2,-0.0],"c":[45.4,463.0,-553.9,4.5],"d":[47.0,511.0,-795.2,-0.0],"e":[45.4,469.6,-553.4,5.0],"f":[31.0,335.2,-795.2,-0.0],"g":[47.0,511.0,-541.6,251.2],"h":[55.0,482.7,-795.2,-0.0],"i":[83.8,163.8,-721.0,-0.0],"j":[-13.0,201.4,-721.0,235.0],"k":[55.0,471.0,-795.2,-0.0],"l":[83.8,208.1,-805.6,0.0],"m":[55.0,759.0,-560.0,-0.0],"n":[55.0,482.5,-560.2,-0.0],"o":[45.4,536.1,-553.9,4.5],"p":[55.0,519.0,-541.1,254.9],"q":[47.0,511.0,-541.1,254.9],"r":[55.0,391.0,-560.0,-0.0],"s":[39.0,467.1,-560.6,3.9],"t":[31.0,335.3,-795.2,-0.0],"u":[47.0,473.1,-560.2,-0.0],"v":[35.8,490.2,-560.0,-0.0],"w":[35.8,627.8,-540.0,-0.0],"x":[35.8,467.8,-560.0,-0.0],"y":[55.0,482.2,-560.0,235.2],"z":[35.8,467.8,-560.0,-0.0],"A":[37.4,698.5,-720.0,-0.2],"B":[71.0,707.6,-720.0,2.3],"C":[51.8,573.1,-724.6,5.8],"D":[71.0,687.0,-720.0,-0.0],"E":[71.0,615.0,-720.0,-0.0],"F":[71.0,578.2,-720.0,-0.0],"G":[51.8,687.6,-723.4,7.0],"H":[71.0,647.0,-720.0,-0.0],"I":[71.0,151.0,-720.0,-0.0],"J":[31.0,496.1,-720.0,6.6],"K":[71.0,631.0,-720.0,-0.0],"L":[71.0,567.0,-720.0,-0.0],"M":[71.0,727.0,-720.0,-0.0],"N":[71.0,663.0,-720.0,-0.0],"O":[51.8,690.2,-725.1,5.3],"P":[71.0,643.8,-720.0,-0.0],"Q":[51.8,769.6,-724.5,5.9],"R":[71.0,643.8,-720.0,-0.0],"S":[47.0,599.0,-725.1,5.3],"T":[32.6,672.6,-720.0,-0.0],"U":[67.8,659.8,-720.0,6.4],"V":[37.4,693.4,-720.0,-0.2],"W":[37.4,693.4,-722.9,-0.0],"X":[37.4,629.4,-720.0,-0.0],"Y":[37.4,618.4,-715.0,-0.0],"Z":[39.0,615.0,-720.0,-0.0],"0":[47.0,575.0,-726.4,6.4],"1":[63.0,319.0,-720.0,-0.0],"2":[47.0,575.0,-726.4,-0.0],"3":[47.0,575.0,-726.4,6.4],"4":[31.0,559.0,-720.0,-0.0],"5":[47.0,575.0,-720.0,6.4],"6":[47.0,575.0,-726.4,6.4],"7":[31.0,543.0,-720.0,-0.0],"8":[47.0,575.0,-726.4,6.4],"9":[47.0,575.0,-726.4,6.4]}},$=s=>document.querySelector(s),T='#f6f2ea',M='#dcf76b',F='#1436d4',P='#2447e2';
+const R=D.r,W=80;
+// y vers le bas ; la ligne de base est a 0
+const path=(c,dx=0)=>c.map(s=>s[0]+s.slice(1).map((v,i)=>i%2?v:v+dx).join(' ')).join('');
+const figs=[];
+function fig(el,box,draw){el=typeof el==='string'?$(el):el;const f=()=>{const w=el.clientWidth;if(!w)return;const [x0,y0,x1,y1]=typeof box==='function'?box(w):box,u=(x1-x0)/w;
+el.innerHTML=`<svg viewBox="${x0} ${y0} ${x1-x0} ${y1-y0}" role="img" aria-label="${el.dataset.l||''}">${draw(K(u,x0,y0,x1,y1),w)}</svg>`};figs.push(f);return f}
+const K=(u,x0,y0,x1,y1)=>{const k={u,
+line:(a,b,c,d,col=T,w=1.5,dash='')=>`<path d="M${a} ${b}L${c} ${d}" fill="none" stroke="${col}" stroke-width="${w*u}" ${dash?`stroke-dasharray="${dash.split(' ').map(v=>v*u).join(' ')}"`:''} stroke-linecap="round"/>`,
+grid:()=>{let s='';for(let x=Math.ceil(x0/80)*80;x<=x1;x+=80)s+=`M${x} ${y0}V${y1}`;for(let y=Math.ceil(y0/80)*80;y<=y1;y+=80)s+=`M${x0} ${y}H${x1}`;return `<path d="${s}" stroke="${T}" stroke-opacity=".17" stroke-width="${u}" fill="none"/>`},
+// contour : trait clair, puis le meme trait un peu plus fin en bleu
+glyph:(g,dx=0,o={})=>{const lw=(o.lw||2)*u,a=(d,w,c)=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;const ps=g[1].map(([c,w])=>[path(c,dx),w]);
+return ps.map(([d,w])=>a(d,w+lw,T)).join('')+ps.map(([d,w])=>a(d,w-lw,o.fill||P)).join('')+(o.axe===false?'':ps.map(([d])=>`<path d="${d}" fill="none" stroke="${T}" stroke-width="${1.3*u}" stroke-dasharray="${7*u} ${5*u}"/>`).join(''))},
+txt:(x,y,s,o={})=>`<text x="${x}" y="${y}" font-size="${(o.s||17)*u}" fill="${o.c||M}" text-anchor="${o.a||'start'}" ${o.halo===false?'':`stroke="${F}" stroke-width="${6*u}" paint-order="stroke" stroke-linejoin="round"`}>${s}</text>`,
+dimH:(a,b,y,s,o={})=>{const t=6*u;return k.line(a,y,b,y,M)+k.line(a,y-t,a,y+t,M)+k.line(b,y-t,b,y+t,M)+k.txt((a+b)/2,y+(o.up?-11*u:25*u),s,{a:'middle'})},
+dimV:(y,z,x,s,o={})=>{const t=6*u;return k.line(x,y,x,z,M)+k.line(x-t,y,x+t,y,M)+k.line(x-t,z,x+t,z,M)+k.txt(x+(o.g?-12*u:12*u),(y+z)/2+6*u,s,{a:o.g?'end':'start'})},
+guide:(y,a=x0,b=x1)=>k.line(a,y,b,y,M,1.5),
+pt:(x,y,r=4.5,c=M,fill=c)=>`<circle cx="${x}" cy="${y}" r="${r*u}" fill="${fill}" stroke="${c}" stroke-width="${1.5*u}"/>`,
+no:(x,y)=>`<rect x="${x-4.5*u}" y="${y-4.5*u}" width="${9*u}" height="${9*u}" fill="${F}" stroke="${T}" stroke-width="${1.7*u}"/>`,
+han:(g,dx=0)=>{let l='',h='',n='';for(const [c] of g[1]){let p;for(const s of c){if(s[0]==='Z')continue;const e=s.slice(-2);if(s[0]==='C'){for(const [q,b] of [[p,[s[1],s[2]]],[e,[s[3],s[4]]]])if(Math.hypot(q[0]-b[0],q[1]-b[1])>3){l+=k.line(q[0]+dx,q[1],b[0]+dx,b[1],M,1.5);h+=k.pt(b[0]+dx,b[1],4,M,F)}}n+=k.no(e[0]+dx,e[1]);p=e}}return l+h+n}};return k};
+const set=(s,arr)=>{let x=0;return [...s].map(c=>{const g=R[c],o=[g,x];x+=g[0];return o}).concat([[null,x]])};
+const lab=(id,t)=>{$(id).dataset.l=t};
+
+lab('#mot','Het woord Brusseleir met zijn hoogtelijnen');
+{const box=w=>{const s=w<700?'Bru':'Brusseleir',W=set(s).pop()[1];return [-20,-900,W+20,w<700?190:110]};
+fig('#mot',box,(k,w)=>{const s=w<700?'Bru':'Brusseleir',L=set(s),X=L.at(-1)[1]+20;let o=k.grid();
+o+=L.slice(0,-1).map(([g,x])=>k.glyph(g,x)+k.han(g,x)).join('');
+const g=(y,t,d)=>k.guide(y)+k.txt(d?X-6*k.u:-14,y-8*k.u,t,{a:d?'end':'start'});
+return o+(w<700?'':g(-806,'Stok van de l, 806',1))+k.guide(-720)+k.txt(w<700?X-6*k.u:-14,-720-(w<700?8:5)*k.u,'Hoofdletters, 720',{a:w<700?'end':'start',s:w<700?17:15,halo:false})+k.guide(-560)+k.txt(w<700?X-6*k.u:L[1][1]+80,-560-8*k.u,'x-hoogte, 560',{a:w<700?'end':'start'})+k.guide(0)+k.txt(-14,24*k.u,'Basislijn, 0')})}
+
+lab('#trait','Het ronde uiteinde van de L met maten');
+fig('#trait',[-60,-840,740,130],k=>{const g=R.L;return k.grid()+k.glyph(g)+k.han(g)+
+`<circle cx="527" cy="-40" r="40" fill="none" stroke="${M}" stroke-width="${2*k.u}"/>`+k.line(527,-40,555.3,-68.3,M,2)+k.txt(575,-82,'R 40')+k.dimH(71,151,-745,'80',{up:1})+k.dimV(-720,0,20,'9',{g:1})+k.dimV(-560,0,685,'7')+k.guide(0)});
+
+lab('#axes','De letter R in de vijf gewichten, op dezelfde as');
+fig('#axes',[20,-770,740,50],k=>{let o=k.grid();const a=D.w,c=['#1436d4','#2447e2','#3558ea','#4a6cf0','#6284f5'];
+for(let i=4;i>=0;i--){const g=a[i],dx=R.R[1][0][0][0][1]-g[1][0][0][0][1];o+=k.glyph(g,dx,{axe:false,lw:1.5,fill:c[i]})}
+return o+R.R[1].map(([q])=>`<path d="${path(q)}" fill="none" stroke="${M}" stroke-width="${2*k.u}"/>`).join('')});
+
+lab('#tailles','De twee taillelijnen van de hoofdletters');
+fig('#tailles',w=>w<700?[-20,-770,3330,980]:[-20,-770,5600,60],(k,w)=>{const m=w<700,A=set('EBMW'),B=set('ARK'),dy=m?920:0,x=m?0:A.at(-1)[1]+300,ew=A.at(-1)[1],bw=B.at(-1)[1];
+const s=(L,y,t,a,b)=>L.slice(0,-1).map(([g,x])=>k.glyph(g,x)).join('')+k.guide(y,a,b);
+return s(A,-428,'',0,ew+(m?330:200))+k.txt(ew+(m?330:200),-428-9*k.u,'428',{a:'end'})+`<g transform="translate(${x} ${dy})">${s(B,-291,'',0,bw+(m?330:200))+k.txt(bw+(m?330:200),-291-9*k.u,'291',{a:'end'})}</g>`});
+
+// angles : sommet, sens (1 vers la droite, -1 vers la gauche), pente
+const AN=[['A',[[77.4,-40,1,65.6]]],['V',[[365.4,-40,1,65.8]]],['W',[[184,-40,1,64.9],[546.8,-40,1,80.6]]],['M',[[399,-428,1,41.2]]],['N',[[623,-40,-1,51.3]]],['X',[[77.4,-40,1,51.3]]],['Z',[[79,-40,1,52.2]]],['K',[[111,-291.2,1,41],[591,-40,-1,49.9]]],['R',[[587.6,-40,-1,47.3]]],['v',[[263,-40,1,68.7]]],['x',[[75.8,-40,1,53.7]]],['k',[[95,-224,1,44.2],[431,-40,-1,53.3]]]];
+for(const [c,l] of AN){const d=document.createElement('div'),h=document.createElement('div'),p=document.createElement('p');h.dataset.l=c+', '+l.map(a=>Math.round(a[3])+'°').join(' en ');p.textContent=l.map(a=>Math.round(a[3])+'°').join(' en ');d.append(h,p);$('#angles').append(d);const g=R[c],m=(820-g[0])/2;
+fig(h,[-m,-830,820-m,20],k=>k.glyph(g,0,{axe:false})+l.map(([x,y,s,a])=>{const r=200,t=a*Math.PI/180,X=x+s*r*Math.cos(t),Y=y-r*Math.sin(t),q=300;return `<path d="M${x} ${y}L${x+s*r} ${y}A${r} ${r} 0 0 ${s>0?0:1} ${X} ${Y}Z" fill="${M}" fill-opacity=".28"/>`+k.line(x,y,x+s*q,y,M,2)+k.line(x,y,x+s*q*Math.cos(t),y-q*Math.sin(t),M,2)+`<path d="M${x+s*r} ${y}A${r} ${r} 0 0 ${s>0?0:1} ${X} ${Y}" fill="none" stroke="${M}" stroke-width="${2*k.u}"/>`+k.pt(x,y,4)}).join(''))}
+
+lab('#rond','De O vergeleken met een ellips');
+fig('#rond',[-30,-780,772,60],k=>k.grid()+k.glyph(R.O,0,{axe:false})+R.O[1].map(([q])=>`<path d="${path(q)}" fill="none" stroke="${T}" stroke-width="${2*k.u}"/>`).join('')+`<ellipse cx="371" cy="-359.9" rx="279.2" ry="325.2" fill="none" stroke="${M}" stroke-width="${2*k.u}" stroke-dasharray="${7*k.u} ${6*k.u}"/>`+k.han(R.O));
+
+lab('#deborde','De onderkant van E en O op de basislijn');
+fig('#deborde',[480,-190,1120,70],k=>k.glyph(R.E,0,{axe:false})+k.glyph(R.O,646,{axe:false})+k.guide(0)+k.line(1017,5.3,1120,5.3,M,1.5,'5 5')+k.txt(1017,5.3+27*k.u,'5 eenheden',{a:'middle'})+k.txt(490,27*k.u,'Basislijn'));
+
+// morceaux communs : lettre, trait, premiers et derniers segments
+const CO=[[['C',0,2,3],['G',0,2,3],['O',0,2,3],['Q',0,2,3]],[['P',0,1,4],['R',0,1,4]],[['b',1,1,4],['d',1,1,4],['p',1,1,4],['q',1,1,4]],[['f',0,2,3],['t',0,2,3],['j',0,2,3]],[['n',1,2,3],['h',1,2,3],['u',1,2,3],['y',0,2,3],['e',0,3,4]],[['6',0,1,6],['9',0,1,6]]];
+const CT=[['De grote ronding','C, G, O en Q hebben dezelfde linkerhelft.'],['De lus','P en R. De R krijgt er een been bij.'],['De buik','Eén voor b, d, p en q, naar links of naar rechts gedraaid.'],['De haak','f, t en j, naar boven of naar onder gedraaid.'],['De boog','Bovenaan in n, h en e, omgekeerd in u en y. De m heeft een eigen, smallere boog.'],['De halve draai','De 9 is de 6 op haar kop.']];
+const com=(k,[g,c,a,b],x=0)=>{const q=R[g][1][c][0];return `<path d="${path([['M',...q[a-1].slice(-2)],...q.slice(a,b+1)],x)}" fill="none" stroke="${M}" stroke-width="${W-2*k.u}" stroke-linecap="round" stroke-linejoin="round"/>`};
+CO.forEach((l,i)=>{const L=set(l.map(a=>a[0]).join('')),w=L.at(-1)[1],o=set(CO[i^1].map(a=>a[0]).join('')).at(-1)[1],d=document.createElement('div'),h=document.createElement('div'),t=document.createElement('h4'),p=document.createElement('p');
+d.style.setProperty('--l',93*w/(w+o)+'%');d.style.setProperty('--m2',Math.min(100,100*w/2950)+'%');h.dataset.l=CT[i][1];t.textContent=CT[i][0];p.textContent=CT[i][1];d.append(h,t,p);$('#com').append(d);
+const low=i===2||i===3||i===4;fig(h,[0,low?-815:-740,w,low?275:20],k=>l.map((a,j)=>k.glyph(L[j][0],L[j][1],{axe:false})+com(k,a,L[j][1])).join(''))});
+
+lab('#blanc','Het wit tussen n, n, o en o');
+fig('#blanc',w=>[-10,-620,2250,w<700?260:150],(k,w)=>{const L=set('nnoo');let o=L.slice(0,-1).map(([g,x])=>k.glyph(g,x,{axe:false})).join('');
+const e=(c)=>{const v=D.e[c];return v};for(let i=0;i<3;i++){const a=L[i][1]+e('nnoo'[i])[1],b=L[i+1][1]+e('nnoo'[i+1])[0],y=i?-275:-200;o+=k.line(a,y,a,40,M,1.2,'4 5')+k.line(b,y,b,40,M,1.2,'4 5')+k.dimH(a,b,40,Math.round(b-a))}return o+k.guide(0,-10,2250).replace(M,T)});
+
+lab('#ital','De a en de n, recht en daarna cursief');
+fig('#ital',[-20,-740,2300,60],k=>{let x=0,o='';for(const [g,n] of [[R.a],[R.n]]){o+=k.glyph(g,x);x+=g[0]}x+=60;const t=Math.tan(Math.PI/18);let z=x;for(const g of D.i){o+=k.glyph(g,x);x+=g[0]}
+const X=x-D.i[1][0]+400.2,h=640;return o+k.guide(0)+k.line(X,-40,X,-40-h,M,2,'6 6')+k.line(X,-40,X+h*t,-40-h,M,2)+k.txt(X-10*k.u,-40-h+14*k.u,'10°',{a:'end'})});
+
+// fiche d'une lettre
+let ch='n';const cb='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789',FA=[...CO,[['3',1,3,3],['5',0,6,6]]];
+const fam=()=>FA.find(l=>l.some(a=>a[0]===ch)),soeurs=()=>(fam()||[]).filter(a=>a[0]!==ch);
+const fi=fig('#ins',()=>{const m=(1040-R[ch][0])/2;return [-m,-880,1040-m,350]},k=>{const [a,b,h,l]=D.b[ch],me=(fam()||[]).find(q=>q[0]===ch);
+return k.grid()+k.guide(0)+k.glyph(R[ch],0,{axe:!me})+(me?com(k,me):'')+k.dimH(a,b,l+34*k.u,Math.round(b-a))+k.dimV(h,l,b+34*k.u,Math.round(l-h))});
+const fs=fig('#so',w=>{const l=soeurs(),t=l.length?set(l.map(a=>a[0]).join('')).at(-1)[1]:1;return [0,-815,Math.max(t,2150),275]},k=>{const l=soeurs();if(!l.length)return '';const L=set(l.map(a=>a[0]).join(''));return l.map((a,j)=>k.glyph(L[j][0],L[j][1],{axe:false})+com(k,a,L[j][1])).join('')});
+const pick=c=>{ch=c;document.querySelectorAll('#ch button').forEach(b=>b.setAttribute('aria-pressed',b.textContent===c));
+const [a,b,h,l]=D.b[c],an=new Set;let cour=false;for(const [q] of R[c][1]){let p;for(const s of q){if(s[0]==='Z')continue;const e=s.slice(-2);if(s[0]==='C')cour=true;if(s[0]==='L'){let t=Math.abs(Math.atan2(e[1]-p[1],e[0]-p[0])*180/Math.PI);if(t>90)t=180-t;if(t>2&&t<88)an.add(Math.round(t))}p=e}}
+const A=[...an].sort((x,y)=>x-y).map(x=>x+'°');$('#lu').textContent=`Breedte ${Math.round(b-a)}\nHoogte ${Math.round(l-h)}`+(A.length?`\n${A.length>1?'Hoeken':'Hoek'} ${A.join(' en ')}`:'');
+const n=soeurs(),N=n.map(x=>x[0]);$('#st').textContent=N.length?(N.length>1?`Zusters: ${N.slice(0,-1).join(', ')} en ${N.at(-1)}`:`Zuster: ${N[0]}`):cour?'Geen zusterletter':'Geen curve, alleen rechte lijnen';$('#so').hidden=!N.length;lab('#ins','Fiche van de letter '+c);lab('#so','Zusterletters: '+N.join(', '));fi();fs()};
+for(const c of cb){const b=document.createElement('button');b.textContent=c;b.onclick=()=>pick(c);$('#ch').append(b)}
+pick('n');{const c=$('#ch'),b=c.querySelector('[aria-pressed=true]');c.scrollLeft=b.offsetLeft-c.clientWidth/2+24}
+let lw=0;const all=()=>{if(innerWidth!==lw){lw=innerWidth;figs.forEach(f=>f())}};new ResizeObserver(all).observe(document.body);all();
+}</script></body></html>
